@@ -1,0 +1,37 @@
+item_id,name,category,color,occasion,weather,warmth,tags
+W01,Crisp White Oxford Shirt,Top,White,Formal,Mild,2,cotton collared button-down office smart
+W02,Light Blue Chambray Shirt,Top,Blue,Smart Casual,Mild,2,denim weave button-down versatile casual
+W03,Black Merino Crewneck Sweater,Top,Black,Smart Casual,Cool,4,fine knit warm minimalist layering
+W04,Olive Ribbed Henley,Top,Green,Casual,Mild,3,textured knit relaxed weekend
+W05,Cream Linen Camp Shirt,Top,Beige,Casual,Hot,1,breathable lightweight summer resort
+W06,Charcoal Turtleneck,Top,Charcoal,Formal,Cold,5,fitted thermal winter sleek
+W07,Heather Grey Heavyweight Tee,Top,Grey,Streetwear,Warm,2,boxy cotton everyday graphic-free
+W08,Burgundy Cable-Knit Sweater,Top,Burgundy,Smart Casual,Cold,5,cozy textured autumn winter
+W09,Navy Polo Shirt,Top,Navy,Smart Casual,Warm,2,pique knit athletic refined
+W10,Ivory Silk Blouse,Top,Cream,Formal,Mild,2,draped elegant evening office
+W11,Rust Flannel Shirt,Top,Rust,Casual,Cool,4,brushed plaid outdoor autumn
+W12,White Mesh Athletic Tank,Top,White,Athleisure,Hot,1,breathable workout training
+W13,Charcoal Tailored Trousers,Bottom,Charcoal,Formal,Mild,3,pleated wool blend office dress
+W14,Dark Indigo Straight Jeans,Bottom,Navy,Smart Casual,Cool,3,selvedge denim classic versatile
+W15,Stone Chino Pants,Bottom,Beige,Smart Casual,Warm,2,cotton twill clean tailored
+W16,Black Cargo Joggers,Bottom,Black,Streetwear,Mild,3,utility pockets relaxed urban
+W17,Khaki Linen Shorts,Bottom,Beige,Casual,Hot,1,breezy warm weather vacation
+W18,Espresso Wool Trousers,Bottom,Brown,Formal,Cold,4,heavyweight tailored winter
+W19,Slate Knit Sweatpants,Bottom,Grey,Athleisure,Cool,3,tapered fleece lounge training
+W20,Washed Black Slim Jeans,Bottom,Black,Streetwear,Mild,3,faded denim night out
+W21,Camel Wool Overcoat,Outerwear,Camel,Formal,Cold,5,long structured winter coat
+W22,Tan Trench Coat,Outerwear,Beige,Formal,Cool,3,belted water-resistant rain spring
+W23,Black Cropped Bomber Jacket,Outerwear,Black,Streetwear,Cool,3,nylon ribbed trim modern
+W24,Sage Field Utility Jacket,Outerwear,Green,Casual,Mild,3,canvas multi-pocket transitional
+W25,Navy Down Puffer Jacket,Outerwear,Navy,Athleisure,Cold,5,insulated quilted freezing weather
+W26,Unstructured Blazer Grey,Outerwear,Grey,Smart Casual,Mild,2,soft shoulder smart layering
+W27,Black Leather Derby Shoes,Footwear,Black,Formal,Mild,3,lace-up dress polished office
+W28,White Minimalist Sneakers,Footwear,White,Smart Casual,Warm,2,clean leather low-top everyday
+W29,Brown Suede Chelsea Boots,Footwear,Brown,Smart Casual,Cool,4,ankle pull-on autumn winter
+W30,Chunky Slate Runners,Footwear,Grey,Streetwear,Mild,3,mesh cushioned urban walking
+W31,Tan Leather Loafers,Footwear,Tan,Formal,Warm,2,slip-on smart summer
+W32,Black Waterproof Hiking Boots,Footwear,Black,Athleisure,Cold,5,lug sole weatherproof outdoor
+W33,Black Leather Belt,Accessory,Black,Formal,Mild,2,silver buckle structured waist
+W34,Cognac Woven Belt,Accessory,Brown,Smart Casual,Warm,2,textured leather casual
+W35,Charcoal Merino Scarf,Accessory,Charcoal,Formal,Cold,4,fringe wrap thermal winter
+W36,Canvas Tote Bag,Accessory,Cream,Casual,Warm,2,everyday carry commuter
